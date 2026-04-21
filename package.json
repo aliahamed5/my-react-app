@@ -1,0 +1,11 @@
+{
+  "name": "react-js-workspace",
+  "private": true,
+  "description": "Runs scripts in my-react-router-app so npm works from this folder too.",
+  "scripts": {
+    "dev": "npm run dev --prefix my-react-router-app",
+    "build": "npm run build --prefix my-react-router-app",
+    "typecheck": "npm run typecheck --prefix my-react-router-app",
+    "start": "npm run start --prefix my-react-router-app"
+  }
+}

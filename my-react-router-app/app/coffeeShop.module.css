@@ -1,0 +1,151 @@
+@import "tailwindcss";
+
+/* App */
+.page {
+  @apply min-h-screen bg-gradient-to-b from-amber-50 via-orange-50 to-stone-100 text-stone-900;
+}
+
+/* Navbar */
+.navHeader {
+  @apply sticky top-0 z-20 border-b border-white/40 bg-white/60 backdrop-blur-xl;
+}
+
+.navBar {
+  @apply mx-auto flex w-full max-w-6xl items-center justify-between px-6 py-4 lg:px-8;
+}
+
+.navLogo {
+  @apply text-xl font-extrabold tracking-tight text-amber-900 transition hover:text-amber-700;
+}
+
+.navLinks {
+  @apply hidden items-center gap-8 text-sm font-medium md:flex;
+}
+
+.navLink {
+  @apply text-stone-700 transition hover:-translate-y-0.5 hover:text-amber-700;
+}
+
+.navCta {
+  @apply rounded-full bg-gradient-to-r from-amber-700 to-orange-700 px-5 py-2.5 text-amber-50 shadow-md shadow-amber-900/20 transition hover:-translate-y-0.5 hover:from-amber-600 hover:to-orange-600 hover:shadow-lg;
+}
+
+/* Hero */
+.heroSection {
+  @apply mx-auto grid w-full max-w-6xl gap-12 px-6 py-20 md:grid-cols-2 md:items-center lg:gap-16 lg:px-8 lg:py-28;
+}
+
+.heroBadge {
+  @apply mb-4 inline-flex rounded-full border border-amber-200 bg-white/70 px-4 py-1 text-xs font-semibold uppercase tracking-[0.2em] text-amber-700 shadow-sm;
+}
+
+.heroTitle {
+  @apply text-4xl font-black leading-tight text-stone-900 sm:text-5xl lg:text-6xl;
+}
+
+.heroTitleAccent {
+  @apply block bg-gradient-to-r from-amber-800 to-orange-700 bg-clip-text text-transparent;
+}
+
+.heroLead {
+  @apply mt-6 max-w-xl text-base leading-relaxed text-stone-600 sm:text-lg;
+}
+
+.heroActions {
+  @apply mt-9 flex flex-wrap items-center gap-4;
+}
+
+.heroBtnPrimary {
+  @apply inline-block rounded-full bg-stone-900 px-7 py-3 text-sm font-semibold text-white shadow-lg shadow-stone-900/20 transition hover:-translate-y-0.5 hover:bg-stone-700;
+}
+
+.heroBtnSecondary {
+  @apply inline-block rounded-full border border-stone-300 bg-white/70 px-7 py-3 text-sm font-semibold text-stone-700 transition hover:-translate-y-0.5 hover:border-amber-300 hover:text-amber-700;
+}
+
+.heroMedia {
+  @apply relative overflow-hidden rounded-[2rem] shadow-2xl shadow-stone-900/20 ring-1 ring-white/60;
+}
+
+.heroImage {
+  @apply h-[360px] w-full object-cover transition duration-700 group-hover:scale-105 sm:h-[460px];
+}
+
+.heroImageOverlay {
+  @apply pointer-events-none absolute inset-0 bg-gradient-to-t from-stone-900/35 via-transparent to-transparent;
+}
+
+/* Menu */
+.menuSection {
+  @apply py-20 lg:py-24;
+}
+
+.menuInner {
+  @apply mx-auto w-full max-w-6xl px-6 lg:px-8;
+}
+
+.menuHeading {
+  @apply text-3xl font-bold text-stone-900 lg:text-4xl;
+}
+
+.menuSubtitle {
+  @apply mt-3 text-stone-600;
+}
+
+.menuGrid {
+  @apply mt-10 grid gap-6 md:grid-cols-3;
+}
+
+.menuCard {
+  @apply rounded-3xl border border-white/70 bg-white/80 p-7 shadow-lg shadow-stone-900/5 backdrop-blur transition duration-300 hover:-translate-y-2 hover:border-amber-200 hover:shadow-2xl hover:shadow-amber-900/10;
+}
+
+.menuCardTitle {
+  @apply text-xl font-semibold text-stone-900 transition group-hover:text-amber-800;
+}
+
+.menuCardDesc {
+  @apply mt-3 text-sm leading-relaxed text-stone-600;
+}
+
+.menuPrice {
+  @apply mt-5 text-lg font-bold text-amber-800;
+}
+
+/* About */
+.aboutSection {
+  @apply pb-20 lg:pb-24;
+}
+
+.aboutGrid {
+  @apply mx-auto grid w-full max-w-6xl gap-8 px-6 md:grid-cols-2 md:items-center lg:gap-12 lg:px-8;
+}
+
+.aboutPanelPrimary {
+  @apply rounded-[2rem] border border-amber-200/60 bg-gradient-to-br from-amber-100 to-orange-100 p-8 shadow-lg shadow-amber-900/10 lg:p-10;
+}
+
+.aboutHeading {
+  @apply text-3xl font-bold text-amber-900 lg:text-4xl;
+}
+
+.aboutLead {
+  @apply mt-5 leading-relaxed text-amber-900/90;
+}
+
+.aboutPanelSecondary {
+  @apply rounded-[2rem] border border-white/70 bg-white/70 p-8 text-stone-700 shadow-lg shadow-stone-900/5 backdrop-blur lg:p-10;
+}
+
+.aboutParagraphSpaced {
+  @apply mt-4;
+}
+
+/* Footer */
+.footerRoot {
+  @apply border-t border-white/10 bg-stone-950 py-10;
+}
+
+.footerInner {
+  @apply mx-auto flex w-full max-w-6xl flex-col items-center justify-between gap-3 px-6 text-sm text-stone-300 md:flex-row lg:px-8;
+}
